@@ -20,9 +20,9 @@ solve puzzles, collect tools, and escape before she catches you.
 
 ---
 
-## 🚀 Play / Download
-You can download and play Granny here:  
-👉 [Official Game Link](https://play.google.com/store/apps/details?id=com.dvloper.granny)  
+## 🚀 Play now: https://humanexpenditureprogram.io/granny
+
+
 
 ---![Granny](https://github.com/user-attachments/assets/fbd2188e-1ca3-408a-8d79-916cead8f606)
 
